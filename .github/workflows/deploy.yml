@@ -27,11 +27,11 @@ jobs:
           node-version: '20'
 
       - name: Install dependencies
-        run: |
+        run: npm install --legacy-peer-deps
           if [ -f package-lock.json ]; then
             npm ci
           else
-            npm install
+            npm install 
           fi
 
       - name: Build production bundle
