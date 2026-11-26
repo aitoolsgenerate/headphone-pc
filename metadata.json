@@ -1,0 +1,8 @@
+{
+  "name": "Wireless Headphones",
+  "description": "Architectural wireless over-ear headphones engineered for active noise cancellation, studio clarity, and all-day battery life.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
